@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grounded-extractor"
+version = "0.1.0"
+description = "Convert source-grounded property graphs into Engram RDF"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "NOTICE", "vendor/engram-ontology/LICENSE-CC-BY-4.0.txt"]
+dependencies = ["rdflib>=7.1.1,<8", "pyshacl>=0.30,<1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grounded_extractor"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"vendor/engram-ontology" = "grounded_extractor/_vendor"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

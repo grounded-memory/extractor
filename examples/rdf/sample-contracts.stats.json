@@ -1,0 +1,13 @@
+{
+  "shacl_conforms": true,
+  "check_evidence_failures": [],
+  "engram_count": 11,
+  "segment_count": 13,
+  "verbatim_count": 12,
+  "normalized_match_count": 0,
+  "not_found_on_engrams": 0,
+  "rejected_claim_count": 2,
+  "held_input_count": 2,
+  "shacl_report": "Validation Report\nConforms: True\n",
+  "demoted_unverified": 0
+}
